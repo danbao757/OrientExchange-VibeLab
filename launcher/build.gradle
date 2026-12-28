@@ -8,7 +8,7 @@ dependencies {
 }
 
 android {
-    namespace "com.picospace.orientexchange.preview"
+    namespace "com.danbao757.orientexchange.vibelab"
     ndkPath "D:/unity hub engine/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/NDK"
     ndkVersion "27.2.12479018"
 
@@ -24,7 +24,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.picospace.orientexchange.preview"
+        applicationId "com.danbao757.orientexchange.vibelab"
         versionName "0.2.1"
         minSdk 29
         targetSdk 36
